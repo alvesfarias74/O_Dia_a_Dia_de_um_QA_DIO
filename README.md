@@ -1,6 +1,3 @@
-Aqui está o conteúdo estruturado para o seu arquivo **README.md**, pronto para ser copiado e colado no seu repositório do GitHub. Ele consolida o aprendizado das fontes com as atividades práticas que desenvolvemos.
-
-```markdown
 # Desafio de Projeto: Prática de Testes Manuais Funcionais no Mundo Ágil
 
 Este repositório contém a documentação e os artefatos de qualidade desenvolvidos para o desafio de projeto do bootcamp **Almaviva Solutions - Back-end com Java & QA**, promovido pela **DIO**. O objetivo principal foi vivenciar o dia a dia de um QA em um ambiente de metodologia ágil, focando em testes manuais funcionais.
