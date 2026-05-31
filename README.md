@@ -35,7 +35,7 @@ Os documentos gerados estão organizados para garantir a rastreabilidade e a tra
 ### 🗺️ Visualizar Mapa Mental
 Você pode conferir o diagrama completo do processo no link abaixo:
 
-👉 **[Clique aqui para visualizar o Mapa Mental](images/Mapa_Mental.png)**
+![Clique aqui para visualizar o Mapa Mental](./images/Mapa_Mental.png)
 
 ---
 *Projeto desenvolvido por Francisco Alves Farias como parte da jornada de formação em QA da DIO.*
